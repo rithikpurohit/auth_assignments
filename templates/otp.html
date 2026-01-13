@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OTP Verification</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Enter OTP</h2>
+        <div class="info">
+            Check your console for the OTP code<br>
+            (Username: {{.}})
+        </div>
+        <form method="POST" action="/otp?user={{.}}">
+            <input type="text" name="otp" placeholder="Enter 6-digit OTP" required pattern="[0-9]{6}" maxlength="6">
+            <button type="submit">Verify OTP</button>
+        </form>
+    </div>
+</body>
+</html>
